@@ -180,3 +180,87 @@ footer h2 {
 footer p {
   color: #d1d5db;
 }
+
+@media (max-width: 768px) {
+  .hero {
+    height: 20rem;
+  }
+
+  .hero-content {
+    padding-top: 6rem;
+  }
+
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  .projects,
+  .contact-form {
+    width: 92%;
+    margin: 3rem auto;
+  }
+
+  .project-card {
+    padding: 1.5rem;
+    min-height: auto;
+  }
+
+  .contact-form {
+    padding: 1.5rem;
+  }
+
+  input,
+  textarea {
+    font-size: 0.95rem;
+  }
+
+  button,
+  .project-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .social-links a {
+    display: block;
+    margin: 0.75rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 18rem;
+  }
+
+  .hero-content {
+    padding-top: 5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .projects,
+  .contact-form {
+    width: 94%;
+  }
+
+  .project-card {
+    padding: 1.25rem;
+  }
+
+  footer {
+    padding: 2.5rem 1rem;
+  }
+}
